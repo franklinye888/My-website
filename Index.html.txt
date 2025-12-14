@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人品牌｜服装与女包供应整合</title>
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+  margin: 0;
+  background: #f7f7f7;
+  color: #222;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lang-btn {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+h1 {
+  font-size: 28px;
+  margin-top: 32px;
+}
+.section {
+  background: #fff;
+  padding: 24px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+.links a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  color: #0066cc;
+}
+.cta {
+  margin-top: 20px;
+}
+.cta a {
+  display: inline-block;
+  margin-right: 12px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #000;
+  color: #fff;
+}
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  margin: 30px 0;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <strong>个人品牌 · Business Hub</strong>
+  <button class="lang-btn" onclick="toggleLang()">PT / 中文</button>
+</header>
+
+<div id="zh">
+  <h1>服装与女包资源整合 · 一站式合作入口</h1>
+
+  <div class="section">
+    <p>
+      我们是一家长期深耕服装与女包行业的中国家庭团队，  
+      在巴西本地拥有服装加工厂、批发零售门店，以及多个电商平台店铺。
+    </p>
+    <p>
+      无论你是<strong>批发客户、零售客户</strong>，  
+      还是寻找<strong>代工、长期合作的商业伙伴</strong>，  
+      都可以通过这里快速找到我们。
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>业务与资源</h3>
+    <div class="links">
+      <a>✔ 服装加工厂（来样 / 代工 / 批量生产）</a>
+      <a>✔ 服装批发与零售</a>
+      <a>✔ 女包批发与零售</a>
+      <a>✔ 电商平台直营网店</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>联系与关注</h3>
+    <div class="cta">
+      <a href="#">WhatsApp 联系</a>
+      <a href="#">Instagram 关注</a>
+      <a href="#" onclick="share()">分享此页面</a>
+    </div>
+  </div>
+</div>
+
+<div id="pt" style="display:none">
+  <h1>Hub de Fornecimento · Roupas e Bolsas</h1>
+
+  <div class="section">
+    <p>
+      Somos uma equipe familiar chinesa atuando há anos no setor de
+      confecção e bolsas no Brasil.
+    </p>
+    <p>
+      Atendemos tanto <strong>clientes finais e atacadistas</strong> quanto
+      <strong>parceiros comerciais e produção sob demanda</strong>.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>Nossos Recursos</h3>
+    <div class="links">
+      <a>✔ Fábrica de confecção</a>
+      <a>✔ Atacado e varejo de roupas</a>
+      <a>✔ Atacado e varejo de bolsas femininas</a>
+      <a>✔ Lojas em plataformas online</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Contato</h3>
+    <div class="cta">
+      <a href="#">WhatsApp</a>
+      <a href="#">Instagram</a>
+      <a href="#" onclick="share()">Compartilhar</a>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  © 个人品牌整合页面 · 长期合作 · 稳定供应
+</div>
+
+</div>
+
+<script>
+function toggleLang() {
+  const zh = document.getElementById("zh");
+  const pt = document.getElementById("pt");
+  zh.style.display = zh.style.display === "none" ? "block" : "none";
+  pt.style.display = pt.style.display === "none" ? "block" : "none";
+}
+
+function share() {
+  if (navigator.share) {
+    navigator.share({
+      title: '服装与女包供应整合',
+      url: window.location.href
+    });
+  } else {
+    alert("请复制链接手动分享");
+  }
+}
+</script>
+
+</body>
+</html>
